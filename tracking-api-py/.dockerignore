@@ -1,0 +1,7 @@
+__pycache__
+.env
+.venv
+tests
+docs
+*.md
+.pytest_cache
